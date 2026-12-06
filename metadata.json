@@ -1,0 +1,6 @@
+{
+  "name": "Zukko — Bolalar O'yin va Ijod Maydoni",
+  "description": "Bolalar uchun quvnoq mantiqiy o'yinlar, matematika sarguzashti, so'z topish va rasm chizish studiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
